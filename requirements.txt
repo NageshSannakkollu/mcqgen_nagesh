@@ -1,5 +1,5 @@
 Openai
-Langchain
+langchain
 streamlit
-python dotenv
-pyPDF2
+python-dotenv
+pyPDF2  
